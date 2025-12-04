@@ -1,0 +1,9 @@
+Name   :  D.Amoolya
+Age    :  18years old
+College:  MGIT
+Course :  BTech
+Branch :  CSE-2
+Hobbies:  Sketching, Listening to music, Swimming
+
+
+
